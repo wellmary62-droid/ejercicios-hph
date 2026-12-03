@@ -1,0 +1,64 @@
+/* Estilo general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #be2924, #474747, #be2924);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* Tarjeta principal */
+body {
+    color: #393052;
+}
+
+body p {
+    width: 350px;
+    padding: 18px 22px;
+    margin: 7px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(75, 40, 100, 0.12);
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+body p:hover {
+    transform: translateY(-4px);
+    background-color: #fdf4ff;
+    box-shadow: 0 8px 20px rgba(75, 40, 100, 0.2);
+}
+
+/* Primeros datos */
+body p:nth-child(1) {
+    border-left: 6px solid #a80909;
+}
+
+body p:nth-child(2) {
+    border-left: 6px solid #a80909;
+}
+
+body p:nth-child(3) {
+    border-left: 6px solid #a80909;
+}
+
+/* Total destacado */
+body p:nth-child(4) {
+    background: linear-gradient(120deg, #a80909, #000000);
+    color: white;
+    font-size: 21px;
+    text-align: center;
+    border-radius: 15px;
+    padding: 22px;
+}

@@ -1,0 +1,82 @@
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe4ef, #f5e6ff, #fce1ed);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* TITULO */
+p {
+    color: #b04c79;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+p::before {
+    content: "♡ ";
+}
+
+p::after {
+    content: " ♡";
+}
+
+/* CONTENEDOR */
+ul {
+    list-style: none;
+    width: 100%;
+    max-width: 430px;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(190, 100, 145, 0.18);
+    border: 2px solid #ffffff;
+}
+
+/* ELEMENTOS DE LA LISTA */
+li {
+    background: #fff0f6;
+    color: #99516f;
+    padding: 17px 20px;
+    margin: 13px 0;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: 600;
+    border: 1px solid #f8c9dc;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* DETALLES DECORATIVOS */
+li::before {
+    content: "♡";
+    color: #e58bad;
+    margin-right: 12px;
+    font-size: 19px;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+li:hover {
+    background: linear-gradient(90deg, #f8c8dc, #e9d5ff);
+    color: #843d65;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(190, 100, 145, 0.15);
+    border-color: #e9a9c5;
+}
+
+li:hover::before {
+    color: #ffffff;
+}
